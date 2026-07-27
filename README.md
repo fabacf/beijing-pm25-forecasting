@@ -13,7 +13,7 @@ The dataset consists of daily station-level records with:
 - Weather measurements: `temp`, `pres`, `dewp`, `rain`, `wspm`, `wd` (wind direction)
 - A `station` identifier and `date`
 
-> Note: raw data files (`data/train.csv`, `data/test.csv`) are not included in this repo. Add your own copies under a `data/` folder to run the notebook.
+
 
 ## Approach
 
@@ -64,4 +64,4 @@ pip install pandas numpy matplotlib scikit-learn xgboost catboost lightgbm
 
 ## Notes
 
-This was completed as part of a university project (team project).
+This was completed as part of a university project.
